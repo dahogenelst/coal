@@ -50,9 +50,6 @@ GEM
       concurrent-ruby (~> 1.0)
     io-console (0.9.5)
     json (3.2.0)
-    json_spec (1.1.5)
-      multi_json (~> 1.0)
-      rspec (>= 2.0, < 4.0)
     logger (1.7.0)
     method_source (1.1.0)
     mime-types (3.7.0)
@@ -62,7 +59,6 @@ GEM
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
-    multi_json (1.21.2)
     multipart-post (2.4.1)
     net-http (0.10.0)
       net-protocol (>= 0.3.0)
@@ -114,7 +110,6 @@ PLATFORMS
   x86_64-linux
 
 DEPENDENCIES
-  json_spec (~> 1.1)
   locomotivecms_coal!
   pry-byebug (~> 3.10)
   rake (~> 13.1)
