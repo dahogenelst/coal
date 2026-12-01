@@ -1,8 +1,12 @@
 # Coal
 
-[![Code Climate](https://codeclimate.com/github/locomotivecms/coal/badges/gpa.svg)](https://codeclimate.com/github/locomotivecms/coal) [![Build Status](https://travis-ci.org/locomotivecms/coal.svg?branch=master)](https://travis-ci.org/locomotivecms/coal) [![Coverage Status](https://coveralls.io/repos/github/locomotivecms/coal/badge.svg?branch=master)](https://coveralls.io/github/locomotivecms/coal?branch=master)
+[![CI](https://github.com/dahogenelst/coal/actions/workflows/ci.yml/badge.svg)](https://github.com/dahogenelst/coal/actions/workflows/ci.yml)
 
-The Ruby API Client for LocomotiveCMS V4.
+> **Modernized fork** of [locomotivecms/coal](https://github.com/locomotivecms/coal), one of the LocomotiveCMS gems
+> kept up to date under [dahogenelst](https://github.com/dahogenelst): Ruby 3.3+ (tested on 3.3 and 4.0), Faraday 2.
+> **Alpha** (2.0.0.alpha1): in development, not used in production yet. Not published on rubygems.org: use it from GitHub.
+
+The Ruby API Client for the LocomotiveCMS [Engine](https://github.com/dahogenelst/engine), used by [Wagon](https://github.com/dahogenelst/wagon).
 
 ## Table of Contents
 
@@ -30,7 +34,7 @@ The Ruby API Client for LocomotiveCMS V4.
 
 ## Installation
 
-    gem install locomotivecms_coal
+    gem 'locomotivecms_coal', github: 'dahogenelst/coal', branch: 'master'
 
 ## Usage
 
@@ -46,7 +50,7 @@ You can get the version of the remote running Engine by calling the following me
 
     client.engine_version
 
-*Note:* Coal supports Engine version **~> 3.0.x**. However, if you do need to request an Engine running a 2.5.x version, use following code instead:
+*Note:* Coal talks to the version 3 of the Engine API (Engine 4 and the modernized Engine 5). However, if you do need to request an Engine running a 2.5.x version, use following code instead:
 
     client = Locomotive::Coal::ClientV2.new('http://www.myengine.dev', { email: <EMAIL>, api_key: <API KEY> })
 
@@ -310,7 +314,7 @@ Check the issues section of the repository to see what is missing.
 
 ## Contributing
 
-1. Fork it ( http://github.com/<my-github-username>/locomotivecms/coal )
+1. Fork it ( https://github.com/dahogenelst/coal/fork )
 2. Create your feature branch (`git checkout -b my-new-feature`)
 3. Commit your changes (`git commit -am 'Add some feature'`)
 4. Push to the branch (`git push origin my-new-feature`)
@@ -320,7 +324,7 @@ Check the issues section of the repository to see what is missing.
 
 **Engine configuration:**
 
-1. You need to run the last version (master branch) of the [Locomotive engine](https://github.com/locomotivecms/engine).
+1. You need to run the last version (master branch) of the [Locomotive engine](https://github.com/dahogenelst/engine).
 2. Pick a different database name to run your Coal specs against.
 3. Run ````bundle exec rake development:bootstrap````
 4. Run the Locomotive server ````bundle exec rails server````
