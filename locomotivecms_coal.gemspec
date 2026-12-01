@@ -7,7 +7,7 @@ Gem::Specification.new do |spec|
   spec.email         = ['didier@nocoffee.fr']
   spec.description   = %q{The LocomotiveCMS Coal is the API ruby client for the LocomotiveCMS platform}
   spec.summary       = %q{The LocomotiveCMS Coal is the API ruby client for the LocomotiveCMS platform}
-  spec.homepage      = 'https://github.com/locomotivecms/coal'
+  spec.homepage      = 'https://github.com/dahogenelst/coal'
   spec.license       = 'MIT'
 
   spec.files = Dir[
