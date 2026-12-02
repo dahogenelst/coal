@@ -34,7 +34,7 @@ The Ruby API Client for the LocomotiveCMS [Engine](https://github.com/dahogenels
 
 ## Installation
 
-    gem 'locomotivecms_coal', github: 'dahogenelst/coal', branch: 'master'
+    gem 'locomotivecms_coal', github: 'dahogenelst/coal', tag: 'v2.0.0.alpha1'
 
 ## Usage
 
